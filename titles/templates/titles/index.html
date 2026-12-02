@@ -14,6 +14,10 @@ Activity Title - Home
 </ul>
 {% endblock %}
 
+<div class="discontinued-banner">
+    <p>This website doesn't work anymore. Strava disabled their API for free users.</p>
+</div>
+
 <section class="titles">
     {% if user.is_authenticated %}
     <p>Welcome back, {{ user.first_name }}!</p>

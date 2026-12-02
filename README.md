@@ -1,5 +1,8 @@
 # Activity Title
 
+⚠️ This website is no longer functional. Strava has disabled their API for free users. ⚠️
+
+
 This is a Django web app that renames Strava activities.
 You create them here, they're saved to a database, and then they'll get applied one-by-one automatically within minutes once a Strava activity is created.
 

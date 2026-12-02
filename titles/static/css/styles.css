@@ -222,3 +222,18 @@ footer {
     font-weight: bold;
     color: #333;
 }
+
+.discontinued-banner {
+    background-color: #ffdddd;
+    border: 2px solid #cc0000;
+    color: #cc0000;
+    padding: 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+.discontinued-banner p {
+    margin: 0;
+}
